@@ -10,21 +10,21 @@ Ejercicio Four : Una tienda de ropa está ofreciendo una promoción en la que se
 
 Ejercicio five : Una persona tiene una cantidad de dinero en su cuenta bancaria y quiere retirar una cantidad fija cada semana durante un mes. Si la persona tiene inicialmente $1000 en su cuenta y retira $200 cada semana, ¿Cuánto dinero le quedará en su cuenta al final del mes?
 
-Ejercicio seis : Desarrollar un programa en Java que calcule la media de tres números introducidos por el usuario y muestre el resultado.
+Ejercicio six : Desarrollar un programa en Java que calcule la media de tres números introducidos por el usuario y muestre el resultado.
 
-Ejercicio siete : Crea un programa en Java que solicite al usuario tres números y determine si el primero es mayor que el segundo y menor que el tercero. El programa debe utilizar tanto operadores de comparación como operadores lógicos.
+Ejercicio seven : Crea un programa en Java que solicite al usuario tres números y determine si el primero es mayor que el segundo y menor que el tercero. El programa debe utilizar tanto operadores de comparación como operadores lógicos.
 
-Ejercicio Ocho : Escribe un programa que lea tres números del usuario y determine cuál es el mayor de los tres utilizando una estructura if-else. 
+Ejercicio Eigth : Escribe un programa que lea tres números del usuario y determine cuál es el mayor de los tres utilizando una estructura if-else. 
 
-Ejercico Nueve : Crea un programa que cuente cuántos números pares hay entre 1 y 100 utilizando un ciclo for
+Ejercico Nine : Crea un programa que cuente cuántos números pares hay entre 1 y 100 utilizando un ciclo for
 
-Ejercico Diez : Escribe un programa que presente un menú al usuario, y dependiendo de la opción seleccionada, realice una operación simple (como sumar dos números, restar, multiplicar o dividir) utilizando una estructura switch
+Ejercico Ten : Escribe un programa que presente un menú al usuario, y dependiendo de la opción seleccionada, realice una operación simple (como sumar dos números, restar, multiplicar o dividir) utilizando una estructura switch
 
-Ejercicio Once : Desarrolla un programa que calcule el factorial de un número dado por el usuario utilizando un ciclo while.
+Ejercicio Eleven : Desarrolla un programa que calcule el factorial de un número dado por el usuario utilizando un ciclo while.
 
-Ejercico Doce : Escribe un programa que genere la tabla de multiplicar de un número ingresado por el usuario utilizando un ciclo for.
+Ejercico Twelve : Escribe un programa que genere la tabla de multiplicar de un número ingresado por el usuario utilizando un ciclo for.
 
-Ejercicio Trece : escribe un programa que pida al usuario que ingrese 5 números y los almacene en un array. Luego, el programa debe calcular e imprimir el **promedio** de esos números.
+Ejercicio Thirtenn : escribe un programa que pida al usuario que ingrese 5 números y los almacene en un array. Luego, el programa debe calcular e imprimir el **promedio** de esos números.
 
 - Usa un array de tamaño 5.
 - Pide al usuario que ingrese los números.
