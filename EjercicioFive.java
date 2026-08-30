@@ -1,16 +1,36 @@
+import java.util.InputMismatchException;
 import java.util.Scanner;
 
 public class EjercicioFive {
 
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
-        System.out.println("Cuanta cantidad de dinero fija gana al mes?");
-        final int numSalarioMensual = scanner.nextInt();
-        System.out.println("Cuantas veces retira por semana?");
-        byte numRetiroSemanal = scanner.nextByte();
-        final byte CANTIDAD_SEMANAS_EN_UN_MES = 4;
-        double cantidadDineroRetiroSemanal = (double) (numSalarioMensual/CANTIDAD_SEMANAS_EN_UN_MES)/(numRetiroSemanal); 
-        System.out.println("Calculando.....");
-        System.out.printf("Cantidad de dinero que puede retirar aproximadamente " , cantidadDineroRetiroSemanal + " Retirando " + numRetiroSemanal +" Veces A la semana" );
-    }
-}
+        int numSalarioMensual;
+        int dineroRetiroSemanal;
+        byte cantidadDeSemanasAMes = 4;
+        try {
+           System.out.println(" Cuanta cantidad de dinero fija gana al mes?");
+           numSalarioMensual = scanner.nextInt();
+           while (numSalarioMensual<0) {
+               System.out.println("Numero no valido intente nuevamente");
+               numSalarioMensual = scanner.nextInt();
+           }
+           System.out.println("Cuantas dinero retira por semana?");
+           dineroRetiroSemanal = scanner.nextInt();
+            while (dineroRetiroSemanal<0) {
+                System.out.println("Numero no valido intente nuevamente");
+                numSalarioMensual = scanner.nextInt();
+           }
+           System.out.println("Calculando.....");
+           dineroRetiroSemanal = numSalarioMensual-(dineroRetiroSemanal*4);
+           System.out.printf("Cantidad de dinero le sobra " + dineroRetiroSemanal  + " Retirando " + dineroRetiroSemanal +  "  A la semana" );
+        } catch (InputMismatchException e) {
+            System.out.print("dato invalido intente nuevamente");
+            scanner.nextLine();
+        }
+       
+    }//cierre main
+
+
+
+}//ciere clase
