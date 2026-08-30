@@ -15,3 +15,7 @@ Ejercicio seis : Desarrollar un programa en Java que calcule la media de tres n�
 Ejercicio siete : Crea un programa en Java que solicite al usuario tres números y determine si el primero es mayor que el segundo y menor que el tercero. El programa debe utilizar tanto operadores de comparación como operadores lógicos.
 
 Ejercicio Ocho : Escribe un programa que lea tres números del usuario y determine cuál es el mayor de los tres utilizando una estructura if-else. 
+
+Ejercico Nueve : Crea un programa que cuente cuántos números pares hay entre 1 y 100 utilizando un ciclo for
+
+Ejercico Diez : Escribe un programa que presente un menú al usuario, y dependiendo de la opción seleccionada, realice una operación simple (como sumar dos números, restar, multiplicar o dividir) utilizando una estructura switch
