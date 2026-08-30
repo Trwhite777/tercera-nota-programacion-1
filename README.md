@@ -19,3 +19,13 @@ Ejercicio Ocho : Escribe un programa que lea tres números del usuario y determi
 Ejercico Nueve : Crea un programa que cuente cuántos números pares hay entre 1 y 100 utilizando un ciclo for
 
 Ejercico Diez : Escribe un programa que presente un menú al usuario, y dependiendo de la opción seleccionada, realice una operación simple (como sumar dos números, restar, multiplicar o dividir) utilizando una estructura switch
+
+Ejercicio Once : Desarrolla un programa que calcule el factorial de un número dado por el usuario utilizando un ciclo while.
+
+Ejercico Doce : Escribe un programa que genere la tabla de multiplicar de un número ingresado por el usuario utilizando un ciclo for.
+
+Ejercicio Trece : escribe un programa que pida al usuario que ingrese 5 números y los almacene en un array. Luego, el programa debe calcular e imprimir el **promedio** de esos números.
+
+- Usa un array de tamaño 5.
+- Pide al usuario que ingrese los números.
+- Usa un bucle para calcular la suma y luego el promedio.
