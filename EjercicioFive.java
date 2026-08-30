@@ -9,8 +9,8 @@ public class EjercicioFive {
         System.out.println("Cuantas veces retira por semana?");
         byte numRetiroSemanal = scanner.nextByte();
         final byte CANTIDAD_SEMANAS_EN_UN_MES = 4;
-        int cantidadRetiroSemanal = (numSalarioMensual/CANTIDAD_SEMANAS_EN_UN_MES)/(numRetiroSemanal); 
+        double cantidadDineroRetiroSemanal = (double) (numSalarioMensual/CANTIDAD_SEMANAS_EN_UN_MES)/(numRetiroSemanal); 
         System.out.println("Calculando.....");
-        System.out.println("Cantidad de dinero que puede retirar " + cantidadRetiroSemanal + " Retirando " + numRetiroSemanal +" Veces A la semana" ) ;
+        System.out.printf("Cantidad de dinero que puede retirar aproximadamente " , cantidadDineroRetiroSemanal + " Retirando " + numRetiroSemanal +" Veces A la semana" );
     }
 }
